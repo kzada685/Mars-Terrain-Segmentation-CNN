@@ -1,1 +1,0 @@
-"""Mars terrain segmentation experiments."""
