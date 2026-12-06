@@ -1,5 +1,11 @@
-# Data, weights and generated results
-/data/
+# Keep the frozen splits and validation subset available to Git.
+/data/*
+!/data/prepared_splits.json
+!/data/validation_random_100.json
+
+# Raw data, prepared arrays, weights and generated results stay local.
+/data/raw/
+/data/prepared_cnn/
 /checkpoints/
 /outputs/
 /runs/
